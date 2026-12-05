@@ -1,6 +1,6 @@
 # Medical and dental clinics
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## Recipe
 
@@ -21,7 +21,7 @@ Hero (a calm, real photo of the clinic or team) → treatments (one page each on
 Primary: booking / call. Secondary: WhatsApp for questions. Trust: real doctors with CMR/CMSR registration, equipment, payment and instalment options.
 
 ## Visual: clichés to avoid
-Mint/teal + white + smiling stock models. Alternatives: skincare-brand calm (Elite Clinic used this — check the log); architectural light and materials of the clinic; documentary photography of the team at work.
+Mint/teal + white + smiling stock models. Alternatives: skincare-brand calm; architectural light and materials of the clinic; documentary photography of the team at work.
 
 ## SEO
 `Dentist`, `MedicalClinic`, `Physician` with `medicalSpecialty`; `FAQPage`.

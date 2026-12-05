@@ -3,7 +3,7 @@
 
 **Policy:**
 - **Motion system + micro-interactions: required on every site**, demos included.
-- **Signature 3D / WebGL / shader moment: required on every full, paid site** (paid). On a quick demo it is optional; if there is no time, ship the motion system and write the 3D idea into the brief for the paid version.
+- **Signature 3D / WebGL / shader moment: required on every full, paid site**. On a quick demo it is optional; if there is no time, ship the motion system and write the 3D idea into the brief for the paid version.
 - This overrides any lighter "Wow" suggestion in the industry recipes and any rule from another skill that bans 3D for local businesses. What changes per client is which effect and why.
 
 Every site has three layers:
@@ -43,7 +43,7 @@ Libraries and where they fit:
 4. Only a logo / sign? → 3D logo or sign, lit like the real storefront.
 5. None of the above makes sense → motion system only, and say so in the brief (quick demos only; for a full site go back to creative direction).
 
-Never: abstract blobs, generic spheres, particle clouds with no meaning, or the same 3D moment as one of the last 3 projects (`project-memory.md`).
+Never: abstract blobs, generic spheres, particle clouds with no meaning, or the same 3D moment as one of your last 3 projects.
 
 ## Tools, from lightest to heaviest
 

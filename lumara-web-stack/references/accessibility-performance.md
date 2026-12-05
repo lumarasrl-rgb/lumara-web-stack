@@ -4,8 +4,8 @@
 
 - Contrast at least 4.5:1 for body text, 3:1 for large text and UI. If the client's brand color fails, adjust its shade, not its hue.
 - Visible focus states (`focus-visible:`); never remove the outline without a replacement.
-- Alt text in Romanian describing the image; decorative images get `alt=""`.
-- `<button>` for actions, `<a>` for navigation, tap targets at least 44px, one `h1` per page, `lang="ro"`.
+- Alt text in the site's language describing the image; decorative images get `alt=""`.
+- `<button>` for actions, `<a>` for navigation, tap targets at least 44px, one `h1` per page, correct `lang` attribute.
 - WebGL/canvas effects get `aria-hidden="true"`; the real text stays in the DOM.
 - Lighthouse Accessibility at least 95.
 

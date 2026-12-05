@@ -6,8 +6,8 @@
 - One signature 3D moment plus a consistent motion system (see Motion and 3D); text stays calm and readable around it.
 - Mobile first. Test that every effect works on a phone or has a fallback.
 - Real contact paths always visible: WhatsApp button, click-to-call phone, address.
-- Copy in Romanian, plain and specific. No invented testimonials or stats; use placeholders the client fills in.
-- Before handing over: run the full QA checklist in Workflow.
+- Copy in the customers' language (Romanian for Romanian clients), plain and specific. No invented testimonials or stats; use placeholders the client fills in.
+- Before handing over: run the full checklist in `qa-checklist.md`.
 
 ## Creative direction (before any code)
 
@@ -18,7 +18,7 @@ Generic sites come from a generic brief, not from weak code. Order: strategy, ar
 **Each concept defines** (5-8 lines each):
 - the one visual idea, in a sentence, tied to this client's world
 - layout and page architecture (what replaces hero + three cards + testimonials + contact)
-- typography (max 2 families, tested with ș ț)
+- typography (max 2 families, tested with the language's special characters, e.g. ș ț)
 - color strategy, taken from their place, products or brand
 - image direction (what to shoot or ask for), decided before sourcing images
 - navigation concept

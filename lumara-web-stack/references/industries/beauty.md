@@ -1,6 +1,6 @@
 # Beauty salons, nails, cosmetics, hair
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## Recipe
 
@@ -21,7 +21,7 @@ Hero (the work, close-up) → services with prices and duration → portfolio (r
 Primary: booking (Cal.com / Booksy / WhatsApp). Secondary: Instagram, call. Trust: real before/after (with consent), named staff, Google reviews link.
 
 ## Visual: clichés to avoid
-Default cream + terracotta, pink everything, italic serif everywhere. Directions used recently (check the log): didone editorial (MiMa), brush stroke + silk shader (Artist Beauty). Alternatives: the colour chart of their products as the system; macro texture of the material; a salon-chair-height photo grid.
+Default cream + terracotta, pink everything, italic serif everywhere. Directions: didone editorial; brush stroke + silk shader; the colour chart of their products as the system; macro texture of the material; a salon-chair-height photo grid.
 
 ## SEO
 `BeautySalon` / `NailSalon` / `HairSalon` / `HealthAndBeautyBusiness`.

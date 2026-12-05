@@ -1,6 +1,6 @@
 # Real estate developers and agencies
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## The real customer
 Big decision, long research; desktop for details, phone for first contact. Wants: availability, floor plans, surfaces, price per m², stage of works, location. Worries: delays, quality, hidden costs.
@@ -12,7 +12,7 @@ Hero (the building / render + stage badge) → availability table → apartment 
 Primary: visit / showroom booking, call. Secondary: brochure download (with consent), WhatsApp. Trust: dated construction photos, permits stated, previous delivered projects.
 
 ## Visual: clichés to avoid
-Render carousels and blue skies. Directions: developer brochure with visible grid and numbers (Nova used this — check the log); architectural model in 3D with floor selection; neighbourhood map as the hero; daylight study.
+Render carousels and blue skies. Directions: developer brochure with visible grid and numbers; architectural model in 3D with floor selection; neighbourhood map as the hero; daylight study.
 
 ## SEO
 `RealEstateListing`, `Residence` / `ApartmentComplex`, `Offer`.

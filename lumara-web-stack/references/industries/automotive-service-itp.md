@@ -1,6 +1,6 @@
 # Car services, ITP stations, diagnostics, alignment, tyres
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## Recipe
 

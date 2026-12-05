@@ -1,6 +1,6 @@
 # Construction, architecture, renovation, interiors
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## The real customer
 Planning a costly project; checks portfolio, process and reliability. Wants: similar past projects, how the process and pricing work, timelines. Worries: delays, budget overruns, quality.

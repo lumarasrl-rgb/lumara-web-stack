@@ -1,6 +1,6 @@
 # Wellness, spa, retreats, therapies
 
-Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Hero composition and 3D moment are checked the same way (`../project-memory.md`).
+Industry recipes (starting points, adapt to each client). These save decisions, they are not templates. Never reuse the same font pair or wow effect on two consecutive clients. Check hero composition and 3D moment against your last projects too.
 
 ## Recipe
 
@@ -19,7 +19,7 @@ Hero (the place, real) → what you experience (a day/schedule) → facilitators
 Primary: booking / deposit or WhatsApp. Secondary: newsletter with a freebie. Trust: real facilitators, real photos of the location, clear cancellation policy.
 
 ## Visual: clichés to avoid
-Cream + terracotta + lotus, blurred bokeh stock. Directions: the location's own palette (forest, stone, wool); a weekly schedule as the centrepiece (Lumina Spa used this — check the log); breathing-rhythm motion.
+Cream + terracotta + lotus, blurred bokeh stock. Directions: the location's own palette (forest, stone, wool); a weekly schedule as the centrepiece; breathing-rhythm motion.
 
 ## SEO
 `HealthAndBeautyBusiness` / `DaySpa`, `Event` for retreats.
