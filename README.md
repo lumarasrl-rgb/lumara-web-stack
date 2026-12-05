@@ -19,6 +19,20 @@ See the results in **[lumara-showcase](https://github.com/lumarasrl-rgb/lumara-s
 - **Romanian legal layer** — company footer, GDPR pages, ANPC for shops (pointers, not legal advice)
 - **QA & handover** — performance budget, accessibility, final visual review, client guide
 
+## Example: a demo built with this skill
+
+A one-page demo for **Terasa L'avion**, a neighbourhood terrace in Bucharest, made by following the skill in quick-demo mode. Every fact comes from public sources (Google Maps, their listing) — no invented prices or reviews. It is a demo, not the restaurant's official site.
+
+- Brief: [`examples/terasa-lavion/CREATIVE-BRIEF.md`](examples/terasa-lavion/CREATIVE-BRIEF.md) — concept "Avionul de hârtie": a paper plane flies through the page on scroll
+- Facts with sources: [`examples/terasa-lavion/VERIFIED-FACTS.md`](examples/terasa-lavion/VERIFIED-FACTS.md)
+- Result: Astro, GSAP (SplitText + MotionPath), ~57 KB JS gzipped, open-now status, sticky call bar on mobile, `Restaurant` JSON-LD
+
+<p>
+  <img src="examples/terasa-lavion/desktop-hero.jpg" width="66%" alt="Desktop hero of the Terasa L'avion demo">
+  <img src="examples/terasa-lavion/mobile-hero.jpg" width="24%" alt="Mobile hero with sticky call bar">
+</p>
+<img src="examples/terasa-lavion/desktop-menu.jpg" width="66%" alt="Menu section with dishes guests mention in reviews">
+
 ## Install
 
 **Claude (web / desktop app)**
@@ -53,10 +67,9 @@ lumara-web-stack/
 
 Simpler start: [local-business-website-skill](https://github.com/lumarasrl-rgb/local-business-website-skill).
 
-## Want it built for you?
+## Author
 
-Lumara Studio builds premium websites for businesses worldwide.
-📩 lumarasrl@gmail.com · 🌐 [lumarastudio.agency](https://lumarastudio.agency)
+Made by [Lumara Studio](https://lumarastudio.agency) · more work in [lumara-showcase](https://github.com/lumarasrl-rgb/lumara-showcase)
 
 ## License
 
